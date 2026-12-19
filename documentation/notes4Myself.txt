@@ -1,0 +1,26 @@
+import {Component} from '@angular/core';
+
+@Component({
+  selector: 'app-root',
+  template: ` Hello {{ city }}, {{1+1}} `,
+})
+export class App {
+  city = 'San Francisco';
+  
+}
+
+
+There is an import at the start, which is just the component used to run everything, the base for angular I think, you can make components with this
+
+In @Component is where the user facing stuff seems to go, I guess it's similar to a function? The evolution of it, they are called @decorators, anything that starts with @ would be one
+
+selector: Gives us a name to reference the component in another template
+Template: HTML part, also we can write TS stuff in there if required, like @if or @else (Well not TS but Angular built in syntax)
+Styles: It's just the CSS (stylesURL and templateURL if you  are looking to use files instead, which should be better for bigger components)
+export class App: Is used to store values it seems, and most of the logic of the component. 'Tis the real TS part of it.
+
+In order to use variables we need to put them between keys {{city}}
+Concatenation does not require a + or anything of the sort thankfully
+
+
+----------------------------------
