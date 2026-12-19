@@ -35,5 +35,5 @@ import { NgOptimizedImage } from '@angular/common';
 export class User {
   logoUrl = '/logo.svg';
   logoAlt = 'Angular logo';
-  username = 'youngTech';
+  username = 'aceFlatwoods';
 }

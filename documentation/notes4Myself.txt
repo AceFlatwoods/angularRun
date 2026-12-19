@@ -22,5 +22,5 @@ export class App: Is used to store values it seems, and most of the logic of the
 In order to use variables we need to put them between keys {{city}}
 Concatenation does not require a + or anything of the sort thankfully
 
-
+(I forgot to use these notes afterwards, so they are just here I guess)
 ----------------------------------

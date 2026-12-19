@@ -24,7 +24,7 @@ import {FormsModule} from '@angular/forms';
 })
 export class User {
   favoriteFramework = '';
-  username = 'youngTech';
+  username = 'aceFlatwoods';
 
   showFramework() {
   alert(this.favoriteFramework)

@@ -5,5 +5,5 @@ import {Component} from '@angular/core';
   template: ` <div>Username: {{ username }}</div> `,
 })
 export class User {
-  username = 'youngTech';
+  username = 'aceFlatwoods';
 }
